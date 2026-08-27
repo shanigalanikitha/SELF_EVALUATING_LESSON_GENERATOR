@@ -1458,5 +1458,199 @@
     ],
     "failed_reasons": [],
     "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "All technical explanations are correct, no misleading claims, definitions are accurate, and claims are properly qualified."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "The lesson uses simple English, short sentences, and avoids assuming prior AI knowledge."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "A clear, relatable example (COVID‑19 guidelines) is provided that directly illustrates RAG."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms are defined when first introduced and abbreviations are expanded."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers definition, importance, workflow, components, use case, and limitations, and follows the required RAG flow."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Ideas progress logically from introduction to detailed steps, example, components, use cases, limitations, and summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "All technical explanations are correct, no misleading claims, definitions are accurate, and claims are properly qualified."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "The lesson uses simple, short sentences and avoids advanced jargon, making it accessible to a learner with limited English vocabulary."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "A clear, relatable example (student asking about a country’s capital) is provided and directly illustrates the RAG workflow."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (LLM, embedding, vector store, retriever) are defined in simple language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers what RAG is, why it matters, how it works, key components, a use case, and limitations, and follows the essential flow."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Ideas progress logically from introduction to detailed workflow, example, components, use cases, limitations, and summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "FAIL",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "FAIL",
+        "reason": "The lesson incorrectly states that RAG permanently stores retrieved information inside the LLM’s trained parameters and guarantees correctness. RAG retrieves data at runtime and does not alter the model’s weights. These claims are factually wrong."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "FAIL",
+        "reason": "The text uses technical terms such as embeddings, ANN indexes, semantic vectors, and latent representations without explanation, assuming prior AI knowledge. This is unsuitable for a learner with limited English vocabulary."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "No concrete example is provided to illustrate how RAG works."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "Key technical terms are introduced without definition or simplification."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "The lesson does not explain what RAG is, why it matters, how it works, its components, a use case, or a limitation. It also omits the essential flow question → retrieve → add context → generate."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "FAIL",
+        "reason": "Statements are disjointed and do not follow a logical sequence. There is no clear progression from definition to process."
+      }
+    ],
+    "failed_reasons": [
+      "Incorrect technical claims about RAG permanently storing data and guaranteeing correctness.",
+      "Use of unexplained technical jargon unsuitable for beginners.",
+      "Absence of a concrete example.",
+      "Missing definitions for key terms.",
+      "Failure to cover essential RAG concepts and flow.",
+      "Disjointed, non‑linear presentation."
+    ],
+    "improvement_instructions": [
+      "Rewrite the lesson to accurately describe RAG: a system that retrieves relevant documents at query time and feeds them into a language model.",
+      "Explain that RAG does not modify the model’s weights and does not guarantee perfect answers.",
+      "Use simple, everyday language and avoid or explain all technical terms (e.g., embeddings = ‘vector representations of words’, ANN = ‘approximate nearest neighbor search’).",
+      "Include a clear, relatable example (e.g., searching a library for a book to answer a question).",
+      "Cover the key points: definition, importance, workflow (question → retrieve → add context → generate), components, a practical use case, and a limitation (e.g., retrieval latency).",
+      "Organize the lesson in a logical order: start with a simple definition, then explain why it matters, describe the step‑by‑step process, give an example, and finish with a limitation."
+    ]
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 2,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "All technical explanations are correct, no misleading claims, definitions are accurate, and claims are properly qualified."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Uses simple English, short sentences, and no assumed prior AI knowledge."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "Provides a clear, relatable library example that directly illustrates the RAG flow."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms are defined in plain language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "Lesson covers definition, importance, workflow, components, use case, and limitations, including the essential RAG flow."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Ideas progress logically from introduction to detailed workflow, example, components, use case, limitations, and summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
   }
 ]

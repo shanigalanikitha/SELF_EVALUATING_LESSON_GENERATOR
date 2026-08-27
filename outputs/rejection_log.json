@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "attempt": 1,
+    "lesson": "# Introduction to RAG\n\nRAG means Retrieval-Augmented Generation.\n\nRAG permanently stores all retrieved information\ninside the LLM's trained parameters.\n\nIt guarantees that every answer produced by the AI\nis always correct.\n\nThe system uses embeddings, ANN indexes,\nsemantic vectors, and latent representations.\n\nRAG is useful for AI applications.",
+    "failed_reasons": [
+      "Incorrect technical claims about RAG permanently storing data and guaranteeing correctness.",
+      "Use of unexplained technical jargon unsuitable for beginners.",
+      "Absence of a concrete example.",
+      "Missing definitions for key terms.",
+      "Failure to cover essential RAG concepts and flow.",
+      "Disjointed, non‑linear presentation."
+    ],
+    "improvement_instructions": [
+      "Rewrite the lesson to accurately describe RAG: a system that retrieves relevant documents at query time and feeds them into a language model.",
+      "Explain that RAG does not modify the model’s weights and does not guarantee perfect answers.",
+      "Use simple, everyday language and avoid or explain all technical terms (e.g., embeddings = ‘vector representations of words’, ANN = ‘approximate nearest neighbor search’).",
+      "Include a clear, relatable example (e.g., searching a library for a book to answer a question).",
+      "Cover the key points: definition, importance, workflow (question → retrieve → add context → generate), components, a practical use case, and a limitation (e.g., retrieval latency).",
+      "Organize the lesson in a logical order: start with a simple definition, then explain why it matters, describe the step‑by‑step process, give an example, and finish with a limitation."
+    ]
+  }
+]

@@ -25,6 +25,10 @@
     "Avoid this repeated issue in future lessons: Unexplained technical jargon.",
     "Avoid this repeated issue in future lessons: Missing coverage of key points such as definition, purpose, workflow, components, use case, and limitation.",
     "Avoid this repeated issue in future lessons: Lack of logical flow and structure.",
-    "Avoid this repeated issue in future lessons: Important technical terms such as \"neural network\" and \"transformer layer\" were introduced before being explained, violating the requirement that jargon be clarified at first use."
+    "Avoid this repeated issue in future lessons: Important technical terms such as \"neural network\" and \"transformer layer\" were introduced before being explained, violating the requirement that jargon be clarified at first use.",
+    "Avoid this repeated issue in future lessons: Incorrect technical claims about RAG permanently storing data and guaranteeing correctness.",
+    "Avoid this repeated issue in future lessons: Use of unexplained technical jargon unsuitable for beginners.",
+    "Avoid this repeated issue in future lessons: Missing definitions for key terms.",
+    "Avoid this repeated issue in future lessons: Failure to cover essential RAG concepts and flow."
   ]
 }
