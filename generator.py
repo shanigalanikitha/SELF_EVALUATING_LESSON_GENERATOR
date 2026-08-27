@@ -3,16 +3,12 @@ import time
 from langchain_groq import ChatGroq
 
 from config import GROQ_API_KEY, MODEL_NAME
-from models import EvaluationResult
-from prompts import (
-    EVALUATOR_SYSTEM_PROMPT,
-    EVALUATOR_USER_PROMPT,
-)
+from prompts import GENERATOR_SYSTEM_PROMPT, GENERATOR_USER_PROMPT
 
 
-def get_structured_evaluator():
+def get_generator_llm():
     """
-    Create the evaluator only when evaluation is requested.
+    Create the Groq generator client only when needed.
     """
 
     if not GROQ_API_KEY:
@@ -21,28 +17,25 @@ def get_structured_evaluator():
             "Add it to Streamlit Cloud Secrets or the local .env file."
         )
 
-    evaluator_llm = ChatGroq(
+    return ChatGroq(
         api_key=GROQ_API_KEY,
         model=MODEL_NAME,
-        temperature=0,
-    )
-
-    return evaluator_llm.with_structured_output(
-        EvaluationResult
+        temperature=0.4,
     )
 
 
-def evaluate_with_retry(messages, max_attempts: int = 3):
+def invoke_with_retry(messages, max_attempts: int = 3):
     """
-    Run evaluation with retry handling for rate limits.
+    Call the generator LLM with retry handling
+    for temporary rate-limit errors.
     """
 
-    structured_evaluator = get_structured_evaluator()
+    llm = get_generator_llm()
 
-    for attempt in range(1, max_attempts + 1):
+    for attempt_number in range(1, max_attempts + 1):
 
         try:
-            return structured_evaluator.invoke(messages)
+            return llm.invoke(messages)
 
         except Exception as error:
             error_text = str(error).lower()
@@ -56,44 +49,89 @@ def evaluate_with_retry(messages, max_attempts: int = 3):
             if not is_rate_limit:
                 raise
 
-            if attempt == max_attempts:
+            if attempt_number == max_attempts:
                 raise
 
             time.sleep(25)
 
 
-def evaluate_lesson(
+def generate_lesson(
     topic: str,
     target_audience: str,
-    lesson: str,
-) -> EvaluationResult:
+    memory_feedback: list[str],
+    failed_reasons: list[str],
+    improvement_instructions: list[str],
+    attempt: int,
+    force_bad_first_attempt: bool = False,
+) -> str:
     """
-    Evaluate the lesson against all six mandatory
-    hard PASS/FAIL dimensions.
+    Generate or regenerate a beginner lesson.
+
+    Demo mode:
+    force_bad_first_attempt=True intentionally creates
+    a poor first lesson so the evaluator can reject it
+    and trigger regeneration.
     """
 
-    user_prompt = EVALUATOR_USER_PROMPT.format(
-        topic=topic,
-        target_audience=target_audience,
-        lesson=lesson,
+    if force_bad_first_attempt and attempt == 1:
+        return """
+# Introduction to RAG
+
+RAG means Retrieval-Augmented Generation.
+
+RAG permanently stores all retrieved information
+inside the LLM's trained parameters.
+
+It guarantees that every answer produced by the AI
+is always correct.
+
+The system uses embeddings, ANN indexes,
+semantic vectors, and latent representations.
+
+RAG is useful for AI applications.
+""".strip()
+
+    memory_text = (
+        "\n".join(
+            f"- {item}"
+            for item in memory_feedback
+        )
+        if memory_feedback
+        else "No previous memory available."
     )
 
-    result = evaluate_with_retry(
+    failure_text = (
+        "\n".join(
+            f"- {item}"
+            for item in failed_reasons
+        )
+        if failed_reasons
+        else "No previous failures. This is the initial generation."
+    )
+
+    improvement_text = (
+        "\n".join(
+            f"- {item}"
+            for item in improvement_instructions
+        )
+        if improvement_instructions
+        else "No retry instructions."
+    )
+
+    user_prompt = GENERATOR_USER_PROMPT.format(
+        topic=topic,
+        target_audience=target_audience,
+        memory_feedback=memory_text,
+        failed_reasons=failure_text,
+        improvement_instructions=improvement_text,
+        attempt=attempt,
+    )
+
+    response = invoke_with_retry(
         [
-            ("system", EVALUATOR_SYSTEM_PROMPT),
+            ("system", GENERATOR_SYSTEM_PROMPT),
             ("human", user_prompt),
         ]
     )
 
-    has_failure = any(
-        check.status == "FAIL"
-        for check in result.checks
-    )
-
-    result.overall_status = (
-        "FAIL"
-        if has_failure
-        else "PASS"
-    )
-
-    return result
+    return response.content.strip()
