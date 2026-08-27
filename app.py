@@ -1,4 +1,15 @@
+import os
 import streamlit as st
+
+
+# Load GROQ_API_KEY from Streamlit Cloud secrets
+# before importing the workflow and ChatGroq.
+try:
+    if "GROQ_API_KEY" in st.secrets:
+        os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
+except Exception:
+    pass
+
 
 from config import DEFAULT_TOPIC
 from workflow import run_workflow
