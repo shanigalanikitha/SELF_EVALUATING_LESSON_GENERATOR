@@ -1,0 +1,30 @@
+{
+  "learned_feedback": [
+    "Avoid this repeated issue in future lessons: Factual inaccuracies about RAG’s storage and correctness guarantee.",
+    "Avoid this repeated issue in future lessons: Use of advanced jargon without explanation.",
+    "Avoid this repeated issue in future lessons: Absence of a concrete example.",
+    "Avoid this repeated issue in future lessons: Missing definitions for technical terms.",
+    "Avoid this repeated issue in future lessons: Key beginner points (definition, purpose, workflow, components, use case, limitation) are not covered.",
+    "Avoid this repeated issue in future lessons: Content lacks logical order.",
+    "Avoid this repeated issue in future lessons: Factual inaccuracies about how RAG stores information and guarantees correctness.",
+    "Avoid this repeated issue in future lessons: Key beginner-level points are not covered.",
+    "Avoid this repeated issue in future lessons: Lack of logical flow between ideas.",
+    "Avoid this repeated issue in future lessons: The abbreviation LLM is used without expansion.",
+    "Avoid this repeated issue in future lessons: The term \"hallucination\" is mentioned but not defined.",
+    "Avoid this repeated issue in future lessons: Abbreviations such as HTTP, API, Git, and GitHub are used without expansion or simple explanation, violating the requirement to explain all important technical terms when introduced.",
+    "Avoid this repeated issue in future lessons: The term *neural network* is used without explanation, leaving a key concept unclear for the target learner.",
+    "Avoid this repeated issue in future lessons: Key beginner points (purpose, components, use case, limitation) are not covered.",
+    "Avoid this repeated issue in future lessons: Content lacks logical flow.",
+    "Avoid this repeated issue in future lessons: Incorrect factual claims about RAG storing data in LLM parameters and guaranteeing correctness.",
+    "Avoid this repeated issue in future lessons: Use of advanced AI terminology without explanation.",
+    "Avoid this repeated issue in future lessons: Unexplained jargon.",
+    "Avoid this repeated issue in future lessons: Missing coverage of definition, purpose, workflow, components, use case, and limitation.",
+    "Avoid this repeated issue in future lessons: Disjointed, non‑linear presentation.",
+    "Avoid this repeated issue in future lessons: Incorrect factual claims about RAG permanently storing data and guaranteeing correctness.",
+    "Avoid this repeated issue in future lessons: No example to illustrate the concept.",
+    "Avoid this repeated issue in future lessons: Unexplained technical jargon.",
+    "Avoid this repeated issue in future lessons: Missing coverage of key points such as definition, purpose, workflow, components, use case, and limitation.",
+    "Avoid this repeated issue in future lessons: Lack of logical flow and structure.",
+    "Avoid this repeated issue in future lessons: Important technical terms such as \"neural network\" and \"transformer layer\" were introduced before being explained, violating the requirement that jargon be clarified at first use."
+  ]
+}

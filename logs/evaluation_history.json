@@ -1,0 +1,1462 @@
+[
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson accurately describes Retrieval‑Augmented Generation, its components, and workflow without any factual errors or misleading claims."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short, use simple words, and avoid advanced AI terminology. The target learner can follow the lesson without prior knowledge."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "A clear, relatable example (history exam question) is provided that demonstrates retrieval and generation steps."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (retriever, document database, language model, prompt) are defined in simple language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson explains what RAG is, why it matters, how it works, its components, a use case, and a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Information is presented in a logical order: introduction, motivation, definition, usefulness, step‑by‑step process, example, components, use cases, limitations, summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "FAIL",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "FAIL",
+        "reason": "The lesson incorrectly states that RAG permanently stores retrieved information inside the LLM’s parameters and guarantees correct answers. In reality, RAG retrieves data from external sources at inference time and does not alter the model’s weights. These statements are factually wrong."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "FAIL",
+        "reason": "The text uses terms such as embeddings, ANN indexes, semantic vectors, and latent representations without explanation, which are too advanced for a 12th‑grade learner with limited English."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "No example is provided to illustrate how RAG works or its benefits."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "Technical terms are introduced without definition or simplification."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "The lesson omits explanations of what RAG is, why it matters, how it works, its components, a use case, and a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "FAIL",
+        "reason": "The content jumps between unrelated statements without a logical progression."
+      }
+    ],
+    "failed_reasons": [
+      "Factual inaccuracies about RAG’s storage and correctness guarantee.",
+      "Use of advanced jargon without explanation.",
+      "Absence of a concrete example.",
+      "Missing definitions for technical terms.",
+      "Key beginner points (definition, purpose, workflow, components, use case, limitation) are not covered.",
+      "Content lacks logical order."
+    ],
+    "improvement_instructions": [
+      "Rewrite the lesson to accurately describe RAG: explain that it retrieves information from an external database during inference and does not modify the model’s parameters.",
+      "Use simple, everyday English and avoid technical terms unless they are defined in plain language.",
+      "Introduce each term (e.g., embeddings, ANN index) with a brief, clear definition suitable for a non‑English‑medium learner.",
+      "Add a concrete, relatable example (e.g., a student asking a question and the system fetching a relevant paragraph from a textbook).",
+      "Cover all key points: define RAG, explain why it matters, describe the workflow, list main components, give at least one use case, and mention a beginner‑level limitation (e.g., it depends on the quality of the external data).",
+      "Organize the lesson in a logical sequence: start with a simple definition, then purpose, workflow, components, example, use case, limitation, and summary."
+    ]
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 2,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "All technical explanations are correct, definitions are accurate, and no misleading claims are present."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are simple, jargon is explained, and the lesson does not assume prior AI knowledge."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "Includes a clear, relatable example with a student named Arjun that demonstrates the concept."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (embedding, ANN index, retriever, generator) are defined in simple language."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "Lesson covers definition, importance, workflow, components, use case, and a beginner-level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Information is presented in a logical order from introduction to summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson provides correct technical explanations of Retrieval‑Augmented Generation, its components, and workflow. No factual errors or misleading claims are present."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are simple, use everyday words, and avoid advanced AI jargon. The target learner can follow the lesson without prior knowledge."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson includes a clear, relatable example of a student using RAG for biology homework, which illustrates the concept effectively."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms such as embedding, vector store, retriever, and language model are defined in simple language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers what RAG is, why it matters, how it works, its components, a use case, and a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Ideas are presented in a logical order, each section naturally leads to the next, and no advanced concepts are introduced before the basics."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "FAIL",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "FAIL",
+        "reason": "The lesson incorrectly states that RAG permanently stores retrieved information inside the LLM’s parameters and guarantees correct answers. In reality, RAG retrieves data from an external datastore at inference time and does not alter the model’s weights. These statements are factually wrong."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "FAIL",
+        "reason": "The text uses terms such as \"embeddings\", \"ANN indexes\", \"semantic vectors\", and \"latent representations\" without simplification or explanation, making it hard for a learner with limited English vocabulary to understand."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "No example is provided to illustrate how RAG works or its benefits."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "Key technical terms are introduced without definition or context, leaving the learner confused."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "The lesson omits essential beginner-level information such as the purpose of RAG, its components, a use case, and a limitation to remember."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "FAIL",
+        "reason": "The content jumps between unrelated statements without a logical progression or clear structure."
+      }
+    ],
+    "failed_reasons": [
+      "Factual inaccuracies about how RAG stores information and guarantees correctness.",
+      "Use of advanced jargon without explanation.",
+      "Absence of a concrete example.",
+      "Missing definitions for technical terms.",
+      "Key beginner-level points are not covered.",
+      "Lack of logical flow between ideas."
+    ],
+    "improvement_instructions": [
+      "Rewrite the lesson to accurately describe RAG: explain that it retrieves data from an external source during inference and does not modify the model’s weights.",
+      "Use simple, everyday English and avoid technical terms unless they are defined in plain language.",
+      "Introduce each term (e.g., embeddings, ANN indexes) with a clear, short definition and a relatable analogy.",
+      "Add a concrete example, such as a chatbot that looks up recent news articles to answer a question.",
+      "Cover all key points: define RAG, explain why it matters, describe its workflow, list main components, give at least one use case, and mention a beginner-level limitation (e.g., dependency on quality of the external database).",
+      "Organize the lesson in a logical sequence: start with a simple definition, then explain the process step-by-step, followed by example, use case, and limitation."
+    ]
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 2,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "All technical explanations are correct, definitions are accurate, and no misleading claims are present."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are simple, vocabulary is appropriate for a 12th‑grade graduate with limited English, and no prior AI knowledge is assumed."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "Includes a clear, relatable example of a news‑website chatbot that demonstrates the RAG workflow."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (e.g., ANN index, embeddings) are defined in simple language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "Lesson covers definition, importance, workflow, components, use case, and a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Ideas are presented in logical order with smooth transitions between sections."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson provides correct technical explanations of Retrieval‑Augmented Generation, defines all components accurately, and does not present any invented or misleading claims."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short, use simple vocabulary, and avoid advanced AI jargon. The lesson explains terms like hallucinations and knowledge base in plain language. No prior AI knowledge is assumed."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson includes two clear, relatable examples (COVID‑19 vaccine question and Indian history question) that illustrate the retrieval and generation steps."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (retriever, generator, prompt, knowledge base, hallucinations) are defined in simple language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson explains what RAG is, why it matters, how it works, lists components, gives use cases, and mentions a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Information is presented in a logical order: introduction, motivation, definition, usefulness, step‑by‑step process, example, components, use cases, limitations, summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "FAIL",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson provides correct technical explanations of Retrieval‑Augmented Generation, its components, and its benefits. No factual errors or misleading claims are present."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short, use simple words, and avoid advanced AI concepts. The target learner can follow the lesson without prior knowledge."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "A clear, relatable example (COVID‑19 statistics) is included and directly illustrates how RAG works."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "The abbreviation LLM is used without expansion, and the term \"hallucination\" is mentioned but not explained. These are technical terms that the target learner may not understand."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers what RAG is, why it matters, how it works, its components, a use case, and a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Ideas are presented in a logical order from introduction to summary, with smooth transitions between sections."
+      }
+    ],
+    "failed_reasons": [
+      "The abbreviation LLM is used without expansion.",
+      "The term \"hallucination\" is mentioned but not defined."
+    ],
+    "improvement_instructions": [
+      "Expand the abbreviation LLM to \"Large Language Models\" the first time it appears.",
+      "Add a brief definition of \"hallucination\" (e.g., \"the model may add information that is not in the retrieved text\") when it is first introduced.",
+      "Review the lesson for any other technical terms that may be unfamiliar to a 12th‑grade graduate from India and provide simple explanations."
+    ]
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 2,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson accurately describes Retrieval‑Augmented Generation, its steps, benefits, and limitations without any factual errors or misleading claims."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short, use simple words, and avoid advanced AI jargon. The target learner can follow the lesson without prior knowledge."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson includes clear, relatable examples (dengue symptoms, photosynthesis) that illustrate how RAG works."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (LLM, knowledge base, retrieval system, hallucination) are defined in simple language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson explains what RAG is, why it matters, how it works, its components, a use case, and a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Information is presented in a logical order from introduction to detailed steps, examples, components, use cases, limitations, and summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson accurately describes Retrieval‑Augmented Generation, its steps, components, and limitations without any factual errors or misleading claims."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short, simple English is used, and no prior AI knowledge is assumed."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "A clear, relatable example (Indian Constitution) is provided that demonstrates how RAG works."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (LLM, knowledge base, retrieval engine) are defined in plain language and abbreviations are expanded."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers what RAG is, why it matters, how it works, its components, a use case, and a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Information is presented in a logical sequence from introduction to summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "web development",
+    "attempt": 1,
+    "overall_status": "FAIL",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "All technical explanations are correct and no misleading claims are present."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short, simple, and avoid advanced AI terminology. The lesson is understandable for a learner with limited English."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The bakery menu example clearly illustrates the concepts and helps the learner see a real‑world application."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "Abbreviations such as HTTP, API, Git, and GitHub are used without expansion or simple explanation. These terms are important for beginners and should be defined when first mentioned."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers what web development is, why it matters, how it works, key components, a use case, and a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Ideas are presented in a logical order from introduction to detailed workflow, example, components, use cases, and summary."
+      }
+    ],
+    "failed_reasons": [
+      "Abbreviations such as HTTP, API, Git, and GitHub are used without expansion or simple explanation, violating the requirement to explain all important technical terms when introduced."
+    ],
+    "improvement_instructions": [
+      "Add clear, simple definitions for all abbreviations and technical terms when they first appear. For example:",
+      "- HTTP: Hypertext Transfer Protocol – the rule that lets browsers talk to servers.",
+      "- API: Application Programming Interface – a set of rules that lets different software talk to each other.",
+      "- Git: a tool that keeps track of changes you make to code.",
+      "- GitHub: a website where people share and store their Git projects.",
+      "Ensure each term is explained in plain language and that the explanation is placed immediately after the first use of the term."
+    ]
+  },
+  {
+    "topic": "web development",
+    "attempt": 2,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "All technical explanations are correct and no invented claims are present. Definitions of HTML, CSS, JavaScript, HTTP, API, Git, and GitHub are accurate."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short, simple, and avoid advanced vocabulary. The lesson is written in plain English suitable for a 12th‑grade graduate with limited English."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "A clear bakery website example is provided, illustrating HTML, CSS, JavaScript, and publishing steps."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (HTML, CSS, JavaScript, HTTP, API, Git, GitHub, front‑end, back‑end) are defined when first used."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson explains what web development is, why it matters, how it works, key components, a use case, and a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Information is presented in a logical order: introduction, motivation, definition, usefulness, step‑by‑step guide, example, components, use cases, limitations, summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson provides correct technical explanations of Retrieval‑Augmented Generation, its components, and workflow. No factual errors or misleading claims are present."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short and use simple English. The lesson avoids advanced AI jargon until it is explained. The target learner can follow the content without prior knowledge."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "A clear, relatable example (Indian Rebellion of 1857) is included and directly illustrates how RAG works."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (LLM, embeddings, vector store, API, HTTP, Git/GitHub) are defined in simple language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers what RAG is, why it matters, how it works, its components, a use case, and beginner‑level limitations."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Information is presented in a logical order: introduction, motivation, definition, usefulness, step‑by‑step workflow, example, components, use cases, limitations, summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson provides correct technical explanations of RAG, its components, and workflow. No factual errors or misleading claims are present."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short, use simple vocabulary, and avoid advanced AI jargon until it is explained. The content is accessible to a 12th‑grade graduate with limited English."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson includes a clear, relatable example (Riya and ISRO) that demonstrates the RAG process step‑by‑step."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (LLM, API, HTTP, embedding model, etc.) are defined in simple language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers what RAG is, why it matters, how it works, key components, a use case, and a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Information is presented in a logical order: introduction, motivation, definition, usefulness, step‑by‑step workflow, example, components, use cases, limitations, summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson accurately describes Retrieval‑Augmented Generation, its components, and its benefits without any factual errors or misleading claims."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short, use simple vocabulary, and avoid assuming prior AI knowledge. The target learner can follow the lesson."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "A clear, relatable example (student asking about photosynthesis) is provided and directly illustrates how RAG works."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (LLM, API, HTTP, Git/GitHub) are defined in simple language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers what RAG is, why it matters, how it works, its components, a use case, and a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Information is presented in a logical order: introduction, motivation, definition, benefits, step‑by‑step process, example, components, use cases, limitations, summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "FAIL",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson accurately describes RAG, its components, and workflow. No factual errors or invented claims are present."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "The language is mostly simple and sentences are easy to follow. Some technical terms are introduced but are later explained. Overall it is suitable for a 12th‑grade graduate with limited English."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson includes clear, relatable examples (recipe books, student essay) that illustrate how RAG works."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "The term *neural network* is introduced in step 2 without an explanation. This is a key technical term that the target learner may not understand."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All required points are covered: definition, importance, workflow, components, use case, and limitations."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "The lesson follows a logical order from introduction to detailed steps, examples, components, use cases, and summary."
+      }
+    ],
+    "failed_reasons": [
+      "The term *neural network* is used without explanation, leaving a key concept unclear for the target learner."
+    ],
+    "improvement_instructions": [
+      "Add a simple definition of *neural network* when it first appears (e.g., \"a type of computer program that learns patterns from data, similar to how our brain learns from experience\").",
+      "Review the lesson to ensure every technical term is defined in plain language at its first mention.",
+      "Keep the explanations concise and use analogies familiar to the learner."
+    ]
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 2,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson accurately describes Retrieval‑Augmented Generation, its components, and its benefits without any factual errors or misleading claims."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short, use simple English, and avoid assuming prior AI knowledge. The target learner can follow the lesson."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson includes clear, relatable examples (photosynthesis, math problem) that illustrate how RAG works."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (LLM, hallucination, vector store, embeddings, knowledge base, context) are defined in simple language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers what RAG is, why it matters, how it works, its components, a use case, and a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Information is presented in a logical sequence from introduction to summary, with smooth transitions between sections."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "FAIL",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "FAIL",
+        "reason": "The lesson incorrectly states that RAG permanently stores retrieved information inside the LLM’s parameters and guarantees correct answers. In reality, RAG retrieves data from an external datastore at inference time and does not alter the model’s weights. These statements are factually wrong."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "FAIL",
+        "reason": "The text uses terms such as \"embeddings\", \"ANN indexes\", \"semantic vectors\", and \"latent representations\" without simplification or explanation, making it hard for a learner with limited English vocabulary to understand."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "No example is provided to illustrate how RAG works or its benefits."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "Key technical terms are introduced without definition or context, leaving the learner confused."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "The lesson omits essential beginner-level information such as the purpose of RAG, its components, a use case, and a limitation to remember."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "FAIL",
+        "reason": "The content jumps between unrelated statements without a logical progression or clear structure."
+      }
+    ],
+    "failed_reasons": [
+      "Factual inaccuracies about how RAG stores information and guarantees correctness.",
+      "Use of advanced jargon without explanation.",
+      "Absence of a concrete example.",
+      "Missing definitions for technical terms.",
+      "Key beginner-level points are not covered.",
+      "Lack of logical flow between ideas."
+    ],
+    "improvement_instructions": [
+      "Rewrite the lesson to accurately describe RAG: explain that it retrieves data from an external source during inference and does not modify the model’s weights.",
+      "Use simple, everyday English and avoid technical terms unless they are defined in plain language.",
+      "Introduce each term (e.g., embeddings, ANN indexes) with a clear, short definition and a relatable analogy.",
+      "Add a concrete example, such as a chatbot that looks up recent news articles to answer user questions.",
+      "Cover all key points: define RAG, explain why it matters, describe its workflow, list main components, give at least one use case, and mention a beginner-level limitation (e.g., dependency on the quality of the external data).",
+      "Organize the lesson in a logical sequence: start with a simple definition, then explain the process step-by-step, followed by an example, and conclude with practical notes."
+    ]
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 2,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "All technical explanations are correct, definitions are accurate, and no misleading claims are present."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are simple, vocabulary is appropriate for a 12th‑grade graduate with limited English, and no prior AI knowledge is assumed."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson includes a clear, relatable customer‑support chatbot example that illustrates the concept."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (e.g., embeddings, ANN index) are defined in simple language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers definition, importance, workflow, components, use cases, and a beginner‑level limitation."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Ideas are presented in a logical order with smooth transitions between sections."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "FAIL",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "FAIL",
+        "reason": "The lesson incorrectly states that RAG permanently stores retrieved information inside the LLM’s parameters and guarantees correct answers. In reality, RAG retrieves data from an external datastore at inference time and does not alter the model’s weights. These statements are factually wrong."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "FAIL",
+        "reason": "The text uses terms such as \"embeddings\", \"ANN indexes\", \"semantic vectors\", and \"latent representations\" without simplification or explanation, making it hard for a learner with limited English vocabulary."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "No example is provided to illustrate how RAG works or its benefits."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "Technical terms are introduced without definitions or context, leaving the learner confused."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "The lesson omits essential beginner-level information such as the purpose of RAG, its components, a use case, and a limitation to remember."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "FAIL",
+        "reason": "The content jumps between unrelated statements without a logical progression or clear structure."
+      }
+    ],
+    "failed_reasons": [
+      "Factual inaccuracies about RAG’s storage and correctness guarantee.",
+      "Use of advanced jargon without explanation.",
+      "Absence of a concrete example.",
+      "Missing definitions for technical terms.",
+      "Key beginner points (purpose, components, use case, limitation) are not covered.",
+      "Content lacks logical flow."
+    ],
+    "improvement_instructions": [
+      "Rewrite the lesson to accurately describe RAG: explain that it retrieves information from an external database during inference and does not modify the model’s parameters.",
+      "Use simple, everyday English and avoid technical terms unless they are defined in plain language.",
+      "Introduce each term (e.g., embeddings, ANN indexes) with a clear, short definition suitable for a 12th‑grade learner.",
+      "Add a relatable example, such as a chatbot that looks up a recipe from a database before answering.",
+      "Cover all key points: what RAG is, why it matters, how it works, main components, a practical use case, and a beginner‑level limitation (e.g., it depends on the quality of the external data).",
+      "Organize the lesson in a logical sequence: start with a simple definition, then explain the process step by step, followed by an example, and conclude with a summary and a caution."
+    ]
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "All technical explanations are correct, no misleading claims, definitions are accurate, and claims are properly qualified."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "The lesson uses simple English, short sentences, and avoids assuming prior AI knowledge."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "A clear, relatable example with Ravi and climate change is provided."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms are defined when first introduced and abbreviations are expanded."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers definition, importance, workflow, components, use case, and limitations, including the essential RAG flow."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Ideas progress logically from introduction to detailed steps, example, components, use cases, limitations, and summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson accurately describes Retrieval‑Augmented Generation, its components, and workflow. No false claims or over‑promising are present."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short, vocabulary is simple, and explanations are tailored to a learner with limited English proficiency."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "A clear, relatable example of a student using RAG for a science competition is included."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (e.g., vector, embedding, retriever) are defined in plain language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers definition, importance, workflow, components, use case, and limitations, and explicitly shows the question→retrieve→context→generate flow."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Information is presented in a logical sequence from introduction to detailed steps, example, components, use cases, and summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "FAIL",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "FAIL",
+        "reason": "The lesson incorrectly states that RAG permanently stores retrieved information inside the LLM’s trained parameters and guarantees correct answers. In reality, RAG retrieves data from an external datastore at query time and does not modify the model’s parameters. These statements are factually wrong."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "FAIL",
+        "reason": "The lesson uses terms such as embeddings, ANN indexes, semantic vectors, and latent representations without explanation, assuming prior AI knowledge. Sentences are short but the content is too advanced for a 12th‑grade graduate with limited English."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "No concrete example is provided to illustrate how RAG works or why it is useful."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "Key technical terms appear without definition or context, leaving the learner confused."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "The lesson omits essential beginner‑level concepts: definition of RAG, its purpose, workflow (question → retrieve → augment → generate), components, use case, and limitations."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "FAIL",
+        "reason": "The content jumps between unrelated claims and technical terms without a logical progression or clear structure."
+      }
+    ],
+    "failed_reasons": [
+      "Incorrect factual claims about RAG storing data in LLM parameters and guaranteeing correctness.",
+      "Use of advanced AI terminology without explanation.",
+      "Absence of a concrete example.",
+      "Unexplained jargon.",
+      "Missing coverage of definition, purpose, workflow, components, use case, and limitation.",
+      "Disjointed, non‑linear presentation."
+    ],
+    "improvement_instructions": [
+      "Rewrite the lesson to accurately describe RAG: a system that retrieves relevant documents from an external datastore and feeds them to a language model at inference time.",
+      "Explain that RAG does not modify the model’s parameters and does not guarantee perfect answers.",
+      "Introduce all technical terms with simple definitions (e.g., embeddings = numeric representation of text).",
+      "Provide a clear, relatable example (e.g., answering a student’s question about a historical event by retrieving a paragraph from a database).",
+      "Structure the lesson in the order: what RAG is, why it matters, how it works (question → retrieve → augment → generate), key components, a use case, and a limitation.",
+      "Use short sentences, simple vocabulary, and avoid assuming prior AI knowledge."
+    ]
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 2,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "All technical explanations are correct, no invented claims, definitions are accurate, and claims are properly qualified."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Uses simple English, short sentences, and avoids assuming prior AI knowledge."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "Provides clear, relatable examples (Battle of Plassey, student chatbot) that directly illustrate the RAG flow."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms are defined in simple language when first introduced; abbreviations are expanded."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "Lesson covers definition, importance, workflow, components, use case, and limitation; includes the essential RAG flow."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Ideas progress logically from introduction to detailed workflow, components, use cases, and summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "self  introduction",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson provides correct information about self‑introduction, with no factual errors or misleading claims."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are simple, vocabulary is appropriate for a 12th‑grade graduate with limited English, and no prior AI knowledge is assumed."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "Section 6 gives a clear, relatable example that follows the step‑by‑step structure."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (e.g., self‑introduction, AI) are either defined or used in a context that is easy to infer."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers definition, importance, step‑by‑step workflow, components, use cases, and limitations."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Sections progress logically from introduction to motivation, explanation, steps, example, components, use cases, limitations, and summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "how to start the python coding from beginning",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "All technical explanations are correct, no invented claims, definitions are accurate, and statements are properly qualified."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "The lesson uses simple, short sentences and avoids advanced jargon, making it accessible to a learner with limited English."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "Includes clear, relatable examples (Hello World and a name‑greeting program) that directly illustrate the concepts."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms are defined when first introduced and abbreviations are expanded."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson explains what Python coding is, why it matters, how it works, lists beginner components, gives use cases, and discusses limitations."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Information is presented in a logical sequence from introduction to summary without unrelated digressions."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "introduction to LLM",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "All technical explanations are correct, no invented claims, definitions are accurate, and claims are properly qualified."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "The lesson uses simple English, short sentences, and avoids assuming prior AI knowledge."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "A clear, relatable example (student asking about photosynthesis) is included and directly illustrates how an LLM works."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (neural network, parameters, prompt, hallucination) are defined in simple language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers definition, importance, workflow, components, use cases, and limitations, and follows the essential LLM flow."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Ideas progress logically from introduction to motivation, definition, workflow, example, components, use cases, limitations, and summary."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  },
+  {
+    "topic": "introduction to LLM",
+    "attempt": 1,
+    "overall_status": "FAIL",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "FAIL",
+        "reason": "The lesson incorrectly states that RAG permanently stores retrieved information inside the LLM’s trained parameters and guarantees correctness. In reality, RAG retrieves data at runtime from external sources and does not guarantee correctness."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "The sentences are short and use simple English. No complex sentence structures or advanced vocabulary are used."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "No example is provided to illustrate how RAG works or to make the concept relatable."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "Terms such as embeddings, ANN indexes, semantic vectors, and latent representations are introduced without any explanation."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "The lesson does not cover what RAG is, why it matters, how it works, its components, a use case, or a limitation. It also contains incorrect statements."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "FAIL",
+        "reason": "The lesson is a disjointed list of statements with no logical progression or connection between ideas."
+      }
+    ],
+    "failed_reasons": [
+      "Incorrect factual claims about RAG permanently storing data and guaranteeing correctness.",
+      "No example to illustrate the concept.",
+      "Unexplained technical jargon.",
+      "Missing coverage of key points such as definition, purpose, workflow, components, use case, and limitation.",
+      "Lack of logical flow and structure."
+    ],
+    "improvement_instructions": [
+      "Rewrite the lesson to accurately describe RAG: it retrieves relevant documents at runtime and uses them to augment the LLM’s response.",
+      "Include a clear, relatable example (e.g., answering a question about a recent news event by fetching the latest article).",
+      "Explain all technical terms in simple language when first introduced (e.g., embeddings = numerical representations of words).",
+      "Cover all key points: define RAG, explain why it matters, describe the workflow (question → retrieve → augment → generate), list beginner-level components, give at least one use case, and mention a limitation (e.g., dependency on external data quality).",
+      "Organize the lesson in a logical sequence with headings and transitions to guide the learner."
+    ]
+  },
+  {
+    "topic": "introduction to LLM",
+    "attempt": 2,
+    "overall_status": "FAIL",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "All technical explanations are correct, no invented claims, definitions are accurate, and claims are appropriately qualified."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short and simple; the lesson avoids complex jargon until later sections. The target learner can follow the content without prior AI knowledge."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "A clear, relatable example (student asking about Indian space program) is provided and directly illustrates how an LLM works."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "FAIL",
+        "reason": "Terms such as \"neural network\" and \"transformer layer\" are introduced before they are explained. The requirement is that important terms be explained at first introduction, which is not met."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers definition, importance, workflow, components, use case, and limitation of LLMs."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Ideas progress logically from introduction to detailed workflow, example, components, use cases, and limitations."
+      }
+    ],
+    "failed_reasons": [
+      "Important technical terms such as \"neural network\" and \"transformer layer\" were introduced before being explained, violating the requirement that jargon be clarified at first use."
+    ],
+    "improvement_instructions": [
+      "When you first mention a technical term, immediately provide a simple definition. For example, after saying \"neural network\", add a brief sentence like \"a set of layers that process information, similar to how the brain learns patterns.\"",
+      "Similarly, explain \"transformer layer\" right after its first appearance, e.g., \"a special part of the neural network that helps the model focus on important words.\"",
+      "Ensure all jargon introduced in the main text is clarified before the learner encounters it."
+    ]
+  },
+  {
+    "topic": "Introduction to RAG",
+    "attempt": 1,
+    "overall_status": "PASS",
+    "checks": [
+      {
+        "criterion": "ACCURATE & GROUNDED",
+        "weight": 25,
+        "status": "PASS",
+        "reason": "The lesson provides correct technical explanations of RAG, defines all components accurately, and does not present any misleading or invented claims."
+      },
+      {
+        "criterion": "BEGINNER-FRIENDLY LANGUAGE",
+        "weight": 20,
+        "status": "PASS",
+        "reason": "Sentences are short, vocabulary is simple, and the lesson assumes no prior AI knowledge."
+      },
+      {
+        "criterion": "TEACHES BY EXAMPLE",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "A clear, relatable example of a student asking about the first president of the United States is included."
+      },
+      {
+        "criterion": "CLEAR, NO UNEXPLAINED JARGON",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "All technical terms (LLM, embeddings, vector store, retriever, prompt) are defined in plain language when first introduced."
+      },
+      {
+        "criterion": "COVERS THE KEY POINTS",
+        "weight": 15,
+        "status": "PASS",
+        "reason": "The lesson covers what RAG is, why it matters, how it works, key components, a use case, and limitations, and follows the essential flow question → retrieve → add context → generate."
+      },
+      {
+        "criterion": "COHERENT TEACHING FLOW",
+        "weight": 10,
+        "status": "PASS",
+        "reason": "Ideas are presented in a logical order with smooth transitions and no unrelated distractions."
+      }
+    ],
+    "failed_reasons": [],
+    "improvement_instructions": []
+  }
+]
