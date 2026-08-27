@@ -1,3 +1,4 @@
+import json
 import time
 
 from langchain_groq import ChatGroq
@@ -10,7 +11,7 @@ from prompts import (
 )
 
 
-def get_structured_evaluator():
+def get_evaluator_llm():
     """
     Create the Groq evaluator client only when needed.
     """
@@ -21,14 +22,15 @@ def get_structured_evaluator():
             "Add it to Streamlit Cloud Secrets or the local .env file."
         )
 
-    evaluator_llm = ChatGroq(
+    return ChatGroq(
         api_key=GROQ_API_KEY,
         model=MODEL_NAME,
         temperature=0,
-    )
-
-    return evaluator_llm.with_structured_output(
-        EvaluationResult
+        model_kwargs={
+            "response_format": {
+                "type": "json_object"
+            }
+        },
     )
 
 
@@ -37,18 +39,16 @@ def evaluate_with_retry(
     max_attempts: int = 3,
 ):
     """
-    Run structured evaluation with automatic retry handling
-    for temporary rate-limit errors.
+    Run evaluation with retry handling for temporary
+    provider rate-limit errors.
     """
 
-    structured_evaluator = get_structured_evaluator()
+    evaluator_llm = get_evaluator_llm()
 
     for attempt_number in range(1, max_attempts + 1):
 
         try:
-            return structured_evaluator.invoke(
-                messages
-            )
+            return evaluator_llm.invoke(messages)
 
         except Exception as error:
             error_text = str(error).lower()
@@ -74,8 +74,8 @@ def evaluate_lesson(
     lesson: str,
 ) -> EvaluationResult:
     """
-    Evaluate the lesson against all six mandatory
-    hard PASS/FAIL quality dimensions.
+    Evaluate the generated lesson using the six mandatory
+    hard PASS/FAIL criteria.
     """
 
     user_prompt = EVALUATOR_USER_PROMPT.format(
@@ -84,11 +84,37 @@ def evaluate_lesson(
         lesson=lesson,
     )
 
-    result = evaluate_with_retry(
+    response = evaluate_with_retry(
         [
             (
                 "system",
-                EVALUATOR_SYSTEM_PROMPT,
+                EVALUATOR_SYSTEM_PROMPT
+                + """
+
+IMPORTANT JSON OUTPUT RULE:
+Return ONLY one valid JSON object.
+Do not include markdown.
+Do not include ```json code fences.
+Do not include explanations before or after the JSON.
+
+The JSON must follow exactly this structure:
+
+{
+  "checks": [
+    {
+      "criterion": "string",
+      "weight": 25,
+      "status": "PASS",
+      "reason": "string"
+    }
+  ],
+  "overall_status": "PASS",
+  "failed_reasons": [],
+  "improvement_instructions": []
+}
+
+The checks array must contain exactly six rubric checks.
+"""
             ),
             (
                 "human",
@@ -97,7 +123,21 @@ def evaluate_lesson(
         ]
     )
 
-    # Enforce the hard-pass rule in Python too.
+    raw_content = response.content.strip()
+
+    try:
+        parsed_data = json.loads(raw_content)
+
+    except json.JSONDecodeError as error:
+        raise ValueError(
+            "Evaluator returned invalid JSON."
+        ) from error
+
+    result = EvaluationResult.model_validate(
+        parsed_data
+    )
+
+    # Hard PASS rule enforced in Python.
     has_failure = any(
         check.status == "FAIL"
         for check in result.checks
