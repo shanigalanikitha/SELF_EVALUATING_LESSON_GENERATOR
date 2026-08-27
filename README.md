@@ -290,7 +290,7 @@ SELF_EVALUATING_LESSON_GENERATOR/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/shanigalanikitha/SELF_EVALUATING_LESSON_GENERATOR
 cd SELF_EVALUATING_LESSON_GENERATOR
 ```
 
