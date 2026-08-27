@@ -10,24 +10,40 @@ from prompts import (
 )
 
 
-evaluator_llm = ChatGroq(
-    api_key=GROQ_API_KEY,
-    model=MODEL_NAME,
-    temperature=0,
-)
+def get_structured_evaluator():
+    """
+    Create the Groq evaluator client only when needed.
+    """
 
-structured_evaluator = evaluator_llm.with_structured_output(
-    EvaluationResult
-)
+    if not GROQ_API_KEY:
+        raise ValueError(
+            "GROQ_API_KEY is missing. "
+            "Add it to Streamlit Cloud Secrets or the local .env file."
+        )
+
+    evaluator_llm = ChatGroq(
+        api_key=GROQ_API_KEY,
+        model=MODEL_NAME,
+        temperature=0,
+    )
+
+    return evaluator_llm.with_structured_output(
+        EvaluationResult
+    )
 
 
-def evaluate_with_retry(messages, max_attempts: int = 3):
+def evaluate_with_retry(
+    messages,
+    max_attempts: int = 3,
+):
     """
     Run structured evaluation with automatic retry handling
-    for provider rate-limit errors.
+    for temporary rate-limit errors.
     """
 
-    for attempt in range(1, max_attempts + 1):
+    structured_evaluator = get_structured_evaluator()
+
+    for attempt_number in range(1, max_attempts + 1):
 
         try:
             return structured_evaluator.invoke(
@@ -46,12 +62,10 @@ def evaluate_with_retry(messages, max_attempts: int = 3):
             if not is_rate_limit:
                 raise
 
-            if attempt == max_attempts:
+            if attempt_number == max_attempts:
                 raise
 
-            wait_seconds = 25
-
-            time.sleep(wait_seconds)
+            time.sleep(25)
 
 
 def evaluate_lesson(
